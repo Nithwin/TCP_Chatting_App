@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.a
+
+# Common local executable names
+/client
+/server
+/main
+/tempCodeRunnerFile
+
+# VS Code scratch/temp
+.vscode/
